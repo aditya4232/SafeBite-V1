@@ -178,6 +178,7 @@ const FoodDeliveryResults: React.FC<FoodDeliveryResultsProps> = ({ query, city }
   }
 
   return (
+    <>
     <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 p-4">
       {results.map((r, i) => (
         <div key={i} className="bg-safebite-card-bg p-4 rounded-xl border border-safebite-teal/30 shadow-md hover:shadow-lg hover:border-safebite-teal/60 transition-all duration-300 relative">
@@ -351,6 +352,7 @@ const FoodDeliveryResults: React.FC<FoodDeliveryResultsProps> = ({ query, city }
         )}
       </DialogContent>
     </Dialog>
+    </>
   );
 };
 
