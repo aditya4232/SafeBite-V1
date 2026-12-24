@@ -159,12 +159,12 @@ const generateHealthLabels = (product: any): string[] => {
 
 // Get Edamam API keys from environment variables
 // Recipe Search API
-const EDAMAM_RECIPE_APP_ID = import.meta.env.VITE_EDAMAM_RECIPE_APP_ID || 'a522a439';
-const EDAMAM_RECIPE_APP_KEY = import.meta.env.VITE_EDAMAM_RECIPE_APP_KEY || '636a3e9b2dd910c9b39f42bfdcbcf61a';
+const EDAMAM_RECIPE_APP_ID = import.meta.env.VITE_EDAMAM_RECIPE_APP_ID || '';
+const EDAMAM_RECIPE_APP_KEY = import.meta.env.VITE_EDAMAM_RECIPE_APP_KEY || '';
 
 // Food Database API
-const EDAMAM_FOOD_APP_ID = import.meta.env.VITE_EDAMAM_FOOD_APP_ID || '07d50733';
-const EDAMAM_FOOD_APP_KEY = import.meta.env.VITE_EDAMAM_FOOD_APP_KEY || '80fcb49b500737827a9a23f7049653b9';
+const EDAMAM_FOOD_APP_ID = import.meta.env.VITE_EDAMAM_FOOD_APP_ID || '';
+const EDAMAM_FOOD_APP_KEY = import.meta.env.VITE_EDAMAM_FOOD_APP_KEY || '';
 
 // Get real recipes from MongoDB or API
 export const getRecipes = async (query: string): Promise<Recipe[]> => {

@@ -1,22 +1,14 @@
 // src/services/foodApiService.ts
 
 // API Keys from environment variables with fallbacks
-const EDAMAM_APP_ID = import.meta.env.VITE_EDAMAM_APP_ID || '64b66d05';
-const EDAMAM_APP_KEY = import.meta.env.VITE_EDAMAM_APP_KEY || '7598859c968254ec27441ad9ed9197d3';
-const CALORIENINJAS_API_KEY = import.meta.env.VITE_CALORIENINJAS_API_KEY || 'Rl0Rl5Hs9Hn9Yx9Nt9Ht9A==Ck9Nt9Ht9A==Ck9Nt9Ht9A==';
+const EDAMAM_APP_ID = import.meta.env.VITE_EDAMAM_APP_ID || '';
+const EDAMAM_APP_KEY = import.meta.env.VITE_EDAMAM_APP_KEY || '';
+const CALORIENINJAS_API_KEY = import.meta.env.VITE_CALORIENINJAS_API_KEY || '';
 
 // Backup API keys in case the primary ones reach their rate limits
-const EDAMAM_BACKUP_APP_IDS = [
-  '64b66d05',
-  '83bf3c12',
-  'a742d2c9'
-];
+const EDAMAM_BACKUP_APP_IDS: string[] = [];
 
-const EDAMAM_BACKUP_APP_KEYS = [
-  '7598859c968254ec27441ad9ed9197d3',
-  'f5982d5d0f3c1c92a372f0c928617b56',
-  '0c3e9d7f9546b5be3b6405f0c9903f25'
-];
+const EDAMAM_BACKUP_APP_KEYS: string[] = [];
 
 // API Base URLs
 const CALORIENINJAS_BASE_URL = 'https://api.calorieninjas.com/v1';

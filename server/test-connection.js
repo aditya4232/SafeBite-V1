@@ -3,7 +3,10 @@ const { MongoClient } = require('mongodb');
 
 async function testConnection() {
   try {
-    const uri = 'mongodb+srv://safebiteuser:aditya@cluster0.it7rvya.mongodb.net/safebite?retryWrites=true&w=majority';
+    const uri = process.env.MONGODB_URI;
+    if (!uri) {
+      throw new Error('MONGODB_URI environment variable is required');
+    }
     console.log('Attempting to connect to MongoDB at:', uri);
     
     const client = new MongoClient(uri);

@@ -1,5 +1,5 @@
 // CalorieNinjas API key
-export const CALORIE_NINJAS_API_KEY = 'c2bd47af-11fb-45dd-9cac-c3aa89289d75';
+export const CALORIE_NINJAS_API_KEY = import.meta.env.VITE_CALORIENINJAS_API_KEY || '';
 
 // API base URL
 export const CALORIE_NINJAS_API_URL = 'https://api.calorieninjas.com/v1';

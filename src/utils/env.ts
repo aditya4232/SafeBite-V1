@@ -16,8 +16,6 @@ interface EnvVariables {
   FIREBASE_APP_ID: string;
   FIREBASE_MEASUREMENT_ID: string;
 
-  // MongoDB Connection
-  MONGODB_URI: string;
 
   // Food API Keys
   OPENFOODFACT_API_KEY: string;
@@ -79,8 +77,6 @@ export const env: EnvVariables = {
   FIREBASE_APP_ID: getEnvVariable('FIREBASE_APP_ID', '1:203093821661:web:127b2d80f7e08e6c23b334'),
   FIREBASE_MEASUREMENT_ID: getEnvVariable('FIREBASE_MEASUREMENT_ID', 'G-P4KG3JTM4N'),
 
-  // MongoDB Connection
-  MONGODB_URI: getEnvVariable('MONGODB_URI', ''),
 
   // Food API Keys
   OPENFOODFACT_API_KEY: getEnvVariable('OPENFOODFACT_API_KEY', ''),

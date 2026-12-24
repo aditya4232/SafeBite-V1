@@ -33,7 +33,7 @@ A new Flask backend has been added to provide direct access to the MongoDB Atlas
 2. Create a `.env` file with the following variables:
    ```
    PORT=5000
-   MONGODB_URI=mongodb+srv://safebiteuser:aditya@cluster0.it7rvya.mongodb.net/safebite
+   MONGODB_URI=mongodb+srv://<user>:<password>@<cluster>/safebite
    ```
 
 3. Run the development server:
@@ -73,7 +73,7 @@ A new Flask backend has been added to provide direct access to the MongoDB Atlas
    - **Build Command**: `npm install`
    - **Start Command**: `node server.js`
    - **Environment Variables**:
-     - `MONGODB_URI`: `mongodb+srv://safebiteuser:aditya@cluster0.it7rvya.mongodb.net/safebite`
+     - `MONGODB_URI`: `mongodb+srv://<user>:<password>@<cluster>/safebite`
 
 4. Click "Create Web Service"
 
@@ -87,7 +87,7 @@ A new Flask backend has been added to provide direct access to the MongoDB Atlas
    - **Build Command**: `pip install -r backend/requirements.txt`
    - **Start Command**: `cd backend && gunicorn app:app`
    - **Environment Variables**:
-     - `MONGODB_URI`: `mongodb+srv://safebiteuser:aditya@cluster0.it7rvya.mongodb.net/safebite`
+     - `MONGODB_URI`: `mongodb+srv://<user>:<password>@<cluster>/safebite`
 
 4. Click "Create Web Service"
 
@@ -100,7 +100,7 @@ A new Flask backend has been added to provide direct access to the MongoDB Atlas
 The Node.js backend connects to MongoDB Atlas using the connection string provided in the `MONGODB_URI` environment variable. This connection is established in the `server.js` file:
 
 ```javascript
-const MONGODB_URI = process.env.MONGODB_URI || 'mongodb+srv://safebiteuser:aditya@cluster0.it7rvya.mongodb.net/safebite';
+const MONGODB_URI = process.env.MONGODB_URI || 'mongodb+srv://<user>:<password>@<cluster>/safebite';
 
 mongoose.connect(MONGODB_URI, {
   useNewUrlParser: true,
@@ -119,7 +119,7 @@ The Flask backend connects directly to MongoDB Atlas using the PyMongo library. 
 
 ```python
 # MongoDB Atlas URI
-mongo_uri = "mongodb+srv://safebiteuser:aditya@cluster0.it7rvya.mongodb.net/"
+mongo_uri = "mongodb+srv://<user>:<password>@<cluster>/safebite"
 client = MongoClient(mongo_uri)
 db = client["safebite"]  # Database name
 collection = db["Grocery Products"]  # Collection name

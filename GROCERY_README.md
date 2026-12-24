@@ -45,7 +45,7 @@ This is a simplified implementation of a Flask API that connects to MongoDB Atla
 
 The application connects directly to MongoDB Atlas using the following connection string:
 ```
-mongodb+srv://safebiteuser:aditya@cluster0.it7rvya.mongodb.net/
+mongodb+srv://<user>:<password>@<cluster>/safebite
 ```
 
 The database name is `safebite` and the collection name is `Grocery Products`.

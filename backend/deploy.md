@@ -11,7 +11,7 @@
 5. Scroll down to the "Environment" section
 6. Make sure you have these environment variables:
    - `PORT`: `10000`
-   - `MONGO_URI`: `mongodb+srv://safebiteuser:aditya@cluster0.it7rvya.mongodb.net/safebite`
+   - `MONGO_URI`: `mongodb+srv://<user>:<password>@<cluster>/safebite`
    - `DEBUG`: `False`
 7. Click "Save Changes"
 

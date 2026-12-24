@@ -27,7 +27,7 @@ Fill in the following details:
 
 Add the following environment variables:
 
-- `MONGODB_URI`: `mongodb+srv://safebiteuser:aditya@cluster0.it7rvya.mongodb.net/safebite`
+- `MONGODB_URI`: `mongodb+srv://<user>:<password>@<cluster>/safebite`
 - `NODE_ENV`: `production`
 
 ## 5. Create the Web Service

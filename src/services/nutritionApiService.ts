@@ -2,9 +2,9 @@
 import { cacheService } from './cacheService';
 
 // API Keys from environment variables with fallbacks
-const CALORIENINJAS_API_KEY = import.meta.env.VITE_CALORIENINJAS_API_KEY || 'Rl0Rl5Hs9Hn9Yx9Nt9Ht9A==Ck9Nt9Ht9A==Ck9Nt9Ht9A==';
-const FATSECRET_API_KEY = import.meta.env.VITE_FATSECRET_API_KEY || 'a742d2c9f5982d5d0f3c1c92a372f0c928617b56';
-const FATSECRET_API_SECRET = import.meta.env.VITE_FATSECRET_API_SECRET || '0c3e9d7f9546b5be3b6405f0c9903f25';
+const CALORIENINJAS_API_KEY = import.meta.env.VITE_CALORIENINJAS_API_KEY || '';
+const FATSECRET_API_KEY = import.meta.env.VITE_FATSECRET_API_KEY || '';
+const FATSECRET_API_SECRET = import.meta.env.VITE_FATSECRET_API_SECRET || '';
 
 // API Base URLs
 const CALORIENINJAS_BASE_URL = 'https://api.calorieninjas.com/v1';

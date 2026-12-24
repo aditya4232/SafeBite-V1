@@ -8,7 +8,6 @@ import { FoodItem } from './foodApiService';
 export const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://safebite-backend.onrender.com';
 
 // MongoDB URI
-const MONGODB_URI = import.meta.env.VITE_MONGODB_URI || 'mongodb+srv://safebiteuser:aditya@cluster0.it7rvya.mongodb.net/';
 
 // Log the API URL being used
 console.log('Using API URL:', API_BASE_URL);

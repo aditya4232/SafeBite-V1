@@ -1,3 +1,4 @@
+import os
 from pymongo import MongoClient
 import logging
 import json
@@ -10,7 +11,7 @@ def test_atlas_search(query="apple"):
     """Test MongoDB Atlas Search and print results"""
     try:
         # MongoDB Atlas URI
-        mongo_uri = "mongodb+srv://safebiteuser:aditya@cluster0.it7rvya.mongodb.net/safebite"
+        mongo_uri = os.environ.get("MONGODB_URI") or os.environ["MONGO_URI"]
 
         # Connect with a timeout
         logger.info(f"Connecting to MongoDB to search for '{query}'...")

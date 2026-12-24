@@ -30,7 +30,7 @@ This guide explains how to deploy the Grocery API to Render.
 
    - Click on "Environment" tab
    - Add the following environment variables:
-     - `MONGO_URI`: `mongodb+srv://safebiteuser:aditya@cluster0.it7rvya.mongodb.net/`
+     - `MONGO_URI`: `mongodb+srv://<user>:<password>@<cluster>/safebite`
      - `PORT`: `10000`
 
 5. **Deploy**

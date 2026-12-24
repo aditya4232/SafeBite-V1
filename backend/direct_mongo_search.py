@@ -1,9 +1,10 @@
+import os
 from pymongo import MongoClient
 import requests
 import json
 
 # MongoDB Atlas connection string
-MONGO_URI = "mongodb+srv://safebiteuser:aditya@cluster0.it7rvya.mongodb.net/"
+MONGO_URI = os.environ.get("MONGODB_URI") or os.environ["MONGO_URI"]
 DB_NAME = "safebite"
 COLLECTION_NAME = "Grocery Products"
 

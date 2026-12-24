@@ -57,7 +57,7 @@ If you encounter any issues:
 
 Your MongoDB Atlas connection string is:
 ```
-mongodb+srv://safebiteuser:aditya@cluster0.it7rvya.mongodb.net/safebite?retryWrites=true&w=majority
+mongodb+srv://<user>:<password>@<cluster>/safebite
 ```
 
 This database is currently empty. The server will automatically:

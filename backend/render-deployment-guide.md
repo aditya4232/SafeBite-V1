@@ -35,7 +35,7 @@ Make sure your repository has the following files:
 1. Scroll down to the "Environment" section
 2. Add the following environment variables:
    - `PORT`: `10000`
-   - `MONGO_URI`: `mongodb+srv://safebiteuser:aditya@cluster0.it7rvya.mongodb.net/safebite`
+   - `MONGO_URI`: `mongodb+srv://<user>:<password>@<cluster>/safebite`
    - `DEBUG`: `False`
 
 ### 4. Deploy the Service

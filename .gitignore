@@ -77,3 +77,7 @@ coverage/
 .vercel
 .netlify
 .history/
+
+# Python bytecode
+__pycache__/
+*.pyc
